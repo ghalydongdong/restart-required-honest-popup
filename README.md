@@ -1,8 +1,7 @@
-# Restart Required: The Honest One-Line Popup
+# restart-required-honest-popup
 
-[![make.fun · u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
-[![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/ghalydongdong/restart-required-honest-popup/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
-[![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/ghalydongdong/restart-required-honest-popup/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+![make.fun](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)
+![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/ghalydongdong/restart-required-honest-popup/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/ghalydongdong/restart-required-honest-popup/reward.svg)
 
-
-One-line entry for the make.fun bounty [u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7). Run `python3 main.py`; it writes the entry text to `/output/entry.txt`.
+An update prompt that admits what a restart really costs your open work. Submitted for the bounty at https://make.fun/competitions/u-bryanphan-restart-required-to-update-the-honest-one-38780de7
